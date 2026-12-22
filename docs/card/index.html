@@ -88,7 +88,46 @@ footer>*:last-child:hover{background:#123c59}
  footer{padding-block:15px}.email{margin-top:12px}
 }
 @media print{footer,#lang{display:none}body{background:#fff}.card{box-shadow:none}*{print-color-adjust:exact}}
-</style></head>
+footer{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+footer #home:hover{background:#e5f1f8}
+#share-open{grid-column:1/-1}
+#share-panel{color:var(--ink);font-size:14px;background:#fff;width:min(94vw,398px);border:0;padding:8px 18px 10px;border-radius:12px;max-height:94vh;max-height:94dvh;overflow-y:auto;overscroll-behavior:contain;text-align:center}
+#share-panel::backdrop{background:#061526bd}
+#share-panel .share-head{display:flex;align-items:center;justify-content:space-between;margin:0 -7px 8px 0}
+#share-panel h2{font-size:17px;font-weight:620;line-height:1.5}
+#share-panel #share-close{display:grid;place-items:center;width:40px;height:40px;min-height:40px;font-size:25px;background:transparent;color:var(--muted);line-height:1}
+#share-poster{width:min(82%,250px,35vh);width:min(82%,250px,35dvh);height:auto;display:block;margin:0 auto;box-shadow:0 2px 12px #0e2d4018,0 0 0 1px var(--line);-webkit-touch-callout:default}
+#share-panel .share-tips{margin:14px 0 11px;font-size:13px;line-height:1.5;color:var(--muted);text-wrap:balance}
+.share-actions,.share-address{display:flex;gap:8px;align-items:stretch}
+#share-panel .share-actions>*{display:flex;align-items:center;justify-content:center;flex:1;background:#f2f7fa;min-height:42px;border:1px solid #cedde6;color:#123957;padding:4px 3px;border-radius:5px;line-height:1.25;font-size:14px;font-weight:540}
+#share-panel .share-actions>*:hover{background:#e7f2f8}
+.share-address{border:1px solid #c6d9e3;border-radius:6px;margin-top:10px;padding:3px 3px 3px 10px;gap:3px}
+#share-url{min-width:0;flex:1;font:13px var(--sans);color:var(--muted);background:white;border:0;padding:0}
+#share-panel #copy-url{background:var(--navy);color:white;border-radius:4px;padding:0 12px;min-height:38px;flex:none;font-size:14px}
+#share-status{color:#08665e;font-size:13px;line-height:1.45;min-height:1.45em;margin-top:7px}
+@media(max-width:380px){
+ #share-panel{padding-inline:12px}
+ #share-panel .share-actions>*,#share-panel #copy-url{font-size:13px}
+ #share-url{font-size:12px}
+ footer{gap:8px}
+}
+@media(max-height:570px){#share-poster{width:min(54%,146px)}}
+@media print{#share-panel{display:none!important}}
+#share-url:lang(en){font-size:12px}
+@media(max-width:383px){
+ .share-address{flex-direction:column;gap:6px;padding:6px}
+ #share-url{font-size:13px;min-height:26px;text-align:center}
+}
+</style><link rel="canonical" href="https://14rsliu.github.io/card/">
+<meta name="description" content="刘榕昇 Rongsheng Liu · 清华大学环境学院博士后研究员 · 供水管网声学检漏与定位">
+<meta property="og:type" content="website">
+<meta property="og:title" content="刘榕昇 Rongsheng Liu · 清华大学环境学院">
+<meta property="og:description" content="博士后研究员 · 供水管网声学检漏与定位 | Postdoctoral Fellow, Tsinghua University">
+<meta property="og:url" content="https://14rsliu.github.io/card/">
+<meta property="og:image" content="https://14rsliu.github.io/assets/Rongsheng-Liu-zh.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1500">
+</head>
 <body><main><article class="card"><header>
 <svg class="wave" aria-hidden="true" viewBox="0 0 368 60" preserveAspectRatio="none" fill="none" stroke="#d1b881" stroke-width=".6" opacity=".6"><path d="M-8 4 C57 6.0 42 53 127 37 S268 11 380 14"/><path d="M-8 7 C57 7.5 42 51 127 39 S268 12 380 17"/><path d="M-8 10 C57 9.0 42 49 127 41 S268 13 380 20"/><path d="M-8 13 C57 10.5 42 47 127 43 S268 14 380 23"/><path d="M-8 16 C57 12.0 42 45 127 45 S268 15 380 26"/><path d="M-8 19 C57 13.5 42 43 127 47 S268 16 380 29"/><path d="M-8 22 C57 15.0 42 41 127 49 S268 17 380 32"/><path d="M-8 25 C57 16.5 42 39 127 51 S268 18 380 35"/><path d="M-8 28 C57 18.0 42 37 127 53 S268 19 380 38"/><path d="M-8 31 C57 19.5 42 35 127 55 S268 20 380 41"/><path d="M-8 34 C57 21.0 42 33 127 57 S268 21 380 44"/><path d="M-8 37 C57 22.5 42 31 127 59 S268 22 380 47"/><path d="M-8 40 C57 24.0 42 29 127 61 S268 23 380 50"/><path d="M-8 43 C57 25.5 42 27 127 63 S268 24 380 53"/><path d="M-8 46 C57 27.0 42 25 127 65 S268 25 380 56"/><path d="M-8 49 C57 28.5 42 23 127 67 S268 26 380 59"/></svg>
 <button id="lang"><span class="zh">EN</span><span class="en">中文</span></button>
@@ -113,8 +152,31 @@ footer>*:last-child:hover{background:#123c59}
 </section>
 <footer><a id="vcf" download><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span class="zh">保存联系人</span><span class="en">Save contact</span></a>
 <button id="home"><span class="zh">个人主页</span><span class="en">Website</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+<button type="button" id="share-open" aria-haspopup="dialog" aria-controls="share-panel">
+  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4m-6.8 7 6.8 4"/></svg>
+  <span class="zh">分享到微信</span><span class="en">Share to WeChat</span>
+</button>
 </footer>
 </article></main>
+<dialog id="share-panel" aria-labelledby="share-title">
+ <div class="share-head">
+  <h2 id="share-title"><span class="zh">分享到微信</span><span class="en">Share to WeChat</span></h2>
+  <button type="button" id="share-close" aria-label="关闭 · Close" autofocus>×</button>
+ </div>
+ <img id="share-poster" width="1200" height="1500" alt="刘榕昇 · Rongsheng Liu">
+ <p class="share-tips"><span class="zh">长按图片保存，或复制下方链接粘贴到微信。</span><span class="en">Press and hold to save the image, or copy the link and paste it into WeChat.</span></p>
+ <div class="share-actions">
+  <a id="save-poster" download><span class="zh">保存图片</span><span class="en">Save image</span></a>
+  <button id="copy-poster" type="button" hidden><span class="zh">复制图片</span><span class="en">Copy image</span></button>
+  <button id="native-post" type="button" hidden><span class="zh">系统分享</span><span class="en">Share…</span></button>
+ </div>
+ <div class="share-address">
+  <input id="share-url" aria-label="公开名片链接 · Public card URL" type="url" readonly>
+  <button type="button" id="copy-url"><span class="zh">复制链接</span><span class="en">Copy link</span></button>
+ </div>
+ <p id="share-status" role="status" aria-live="polite"></p>
+</dialog>
+
 <script>
 const cards={
   "zh": "data:text/vcard;charset=utf-8;base64,QkVHSU46VkNBUkQNClZFUlNJT046My4wDQpOOuWImDvmppXmmIc7OzsNCkZOOuWImOamleaYhw0KTklDS05BTUU6Um9uZ3NoZW5nIExpdQ0KT1JHOua4heWNjuWkp+Wtpjvnjq/looPlrabpmaINClRJVExFOuWNmuWjq+WQjueglOeptuWRmA0KRU1BSUw7VFlQRT1XT1JLOjE0cnNsaXVAbWFpbC50c2luZ2h1YS5lZHUuY24NClVSTDpodHRwczovL3NjaG9sYXIuZ29vZ2xlLmNvbS9jaXRhdGlvbnM/dXNlcj1zT2ZBa2JZQUFBQUoNCkVORDpWQ0FSRA0K",
@@ -136,6 +198,71 @@ function goHome(){
  location.assign(lang==='en'?'../?lang=en#profile':'../#profile');
 }
 el('home').onclick=goHome;
-document.addEventListener('keydown',e=>{if(e.key==='Escape')goHome()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!el('share-panel').open)goHome()});
 update();
+
+(() => {
+ const panel = el('share-panel'), poster = el('share-poster'), link = el('share-url');
+ const sources = {"zh": "../assets/Rongsheng-Liu-zh.png", "en": "../assets/Rongsheng-Liu-en.png"};
+ let picture, name;
+ const message = (zh, en) => { el('share-status').textContent = lang === 'en' ? en : zh; };
+ el('share-open').onclick = () => {
+   const source = sources[lang];
+   name = 'Rongsheng-Liu-' + lang + '.png';
+   link.value = 'https://14rsliu.github.io/card/' + (lang === 'en' ? '?lang=en' : '');
+   poster.src = source;
+   el('save-poster').href = source;
+   el('save-poster').download = name;
+   el('copy-poster').hidden = !(navigator.clipboard?.write && window.ClipboardItem);
+   el('native-post').hidden = typeof navigator.share !== 'function';
+   message('', '');
+   picture = null;
+   // Prepare the approved PNG before sharing. Never capture the local card itself.
+   fetch(source).then(r => {
+     if (!r.ok) throw Error('image');
+     return r.blob();
+   }).then(blob => {
+     if (poster.getAttribute('src') === source && blob.type === 'image/png') picture = blob;
+   }).catch(() => {});
+   panel.showModal();
+   panel.scrollTop = 0;
+ };
+ el('share-close').onclick = () => panel.close();
+ panel.addEventListener('click', e => {
+   const r = panel.getBoundingClientRect();
+   if (e.target === panel && (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom)) panel.close();
+ });
+ link.onclick = () => link.select();
+ el('copy-url').onclick = async () => {
+   try {
+     await navigator.clipboard.writeText(link.value);
+   } catch {
+     link.focus(); link.select(); link.setSelectionRange(0, link.value.length);
+     let copied = false;
+     try { copied = document.execCommand('copy'); } catch {}
+     if (!copied) return message('链接已选中，请手动复制。', 'Link selected. Copy it manually.');
+   }
+   message('已复制名片链接，打开微信粘贴即可。','Link copied. Paste it into WeChat.');
+ };
+ el('copy-poster').onclick = async () => {
+   try {
+     const blob = picture || fetch(poster.src).then(r => r.blob());
+     await navigator.clipboard.write([new ClipboardItem({'image/png': blob})]);
+     message('已复制名片图片，打开微信粘贴即可。','Card image copied. Paste it into WeChat.');
+   } catch {
+     message('请长按图片保存，或点击“保存图片”。','Press and hold the image or choose Save image.');
+   }
+ };
+ el('native-post').onclick = async () => {
+   const file = picture && new File([picture], name, {type: 'image/png'});
+   const title = lang === 'en' ? 'Rongsheng Liu · Tsinghua University' : '刘榕昇 · 清华大学环境学院';
+   try {
+     if (file && navigator.canShare?.({files: [file]})) await navigator.share({files: [file]});
+     else await navigator.share({title, url: link.value});
+   } catch (err) {
+     if (err.name !== 'AbortError') message('请复制链接或保存图片后发到微信。','Copy the link or save the image to share it in WeChat.');
+   }
+ };
+})();
+
 </script></body></html>
