@@ -957,6 +957,101 @@ dialog.widefig{width:min(95vw,1040px);overscroll-behavior:contain}
  #profile .profile-band *{color:var(--ink)!important}
 }
 
+</style><style>
+#profile .featured.no-figure{display:block}
+#profile #works{scroll-margin-top:90px}
+#fe-edit,#fe-draft button,#fe-editor button{font-weight:550}
+#fe-edit{display:inline-flex;align-items:center;gap:5px;font:500 14px var(--sans);margin-left:auto;padding:7px}
+#fe-editor svg,#fe-edit svg{height:18px;width:18px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+#fe-draft{display:flex;align-items:center;gap:12px;padding:10px 14px;font-size:14px;border-left:3px solid #16868a;background:#edf8f8;color:#135362}
+#fe-draft button{margin-left:auto;white-space:nowrap}
+#fe-editor{padding:0;border:none;width:min(978px,95vw);height:min(694px,90vh);height:min(694px,90dvh);max-height:96dvh;background:white;color:var(--ink);box-shadow:0 20px 66px #05183147;border-radius:10px;font:14px/1.5 var(--sans);overflow:hidden}
+#fe-editor[open]{display:flex;flex-direction:column}
+#fe-editor::backdrop{background:#041c33a8}
+#fe-editor :focus-visible{outline-offset:-2px}
+.fe-top,.fe-heading,.fe-bottom,.fe-bottom>div,.fe-search,.fe-buttons,.fe-tabs,.fe-transfer>div{display:flex;align-items:center;gap:10px}
+.fe-heading,.fe-top,.fe-bottom{justify-content:space-between}
+.fe-top{color:#fff;background:var(--deep);padding:14px 21px 14px 25px}
+#fe-title{font:600 20px/1.4 var(--sans);color:inherit;letter-spacing:0}
+#fe-close{color:#cde6ec;width:36px;height:36px;display:grid;place-items:center;border-radius:4px}
+#fe-close:hover{background:#ffffff21}
+#fe-close svg{width:23px;height:23px}
+.fe-work{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:100%}
+.fe-tabs{display:none}
+.fe-pane{display:flex;flex-direction:column;min-width:0;min-height:0;padding:0 23px}
+#fe-current{background:#f3f8fb;border-right:1px solid var(--rule)}
+#fe-editor .fe-heading,#fe-editor h3{font:600 16px/1.45 var(--sans);letter-spacing:0;color:var(--title)}
+.fe-heading{padding:18px 0 14px}
+#fe-editor .fe-heading button{font-size:13px}
+.fe-size,#fe-count{color:#057179;font:500 14px var(--mono);margin-left:4px}
+#fe-count:lang(en){margin:0}
+#fe-library>.fe-heading{justify-content:flex-start;gap:2px}
+.fe-search{border:1px solid #c3d7df;border-radius:5px;padding:0 12px;min-height:41px;color:var(--quiet);margin-bottom:4px}
+.fe-search:focus-within{border-color:#007681;box-shadow:0 0 0 2px #d9eeee}
+#fe-query{background:none;border:0;padding:0;flex:1;min-width:0;color:var(--ink);outline:0}
+#fe-selection,#fe-options{margin:0;padding:0;overflow:auto;list-style:none;overscroll-behavior:contain;scrollbar-width:thin}
+#fe-selection{border-top:1px solid #c8dce6}
+.fe-row{display:flex;align-items:start;gap:13px;padding:15px 0;border-bottom:1px solid var(--rule);width:100%;text-align:left}
+.fe-num{font:500 15px/1.42 var(--mono);color:#00797d}
+.fe-info{flex:1;min-width:0}
+.fe-name{display:block;color:var(--title);font:550 14px/1.38 var(--sans);text-wrap:pretty}
+.fe-details{display:block;color:var(--quiet);font:400 12.5px/1.55 var(--sans);margin-top:5px}
+.fe-details i{color:#007470;font-style:normal}
+.fe-buttons{margin:6px 0 -4px;gap:7px}
+.fe-buttons button,#fe-options .fe-mark{border-radius:4px;display:grid;place-items:center;min-width:32px;height:30px;border:1px solid #c9dce4;color:#17536b;background:white}
+#fe-editor .fe-buttons button:disabled{opacity:.38}
+#fe-editor .fe-buttons button:enabled:hover,#fe-options button:hover .fe-mark{border-color:#039094;color:#006f71;background:#e4f7f6}
+#fe-editor .fe-buttons .fe-remove{display:inline-flex;gap:4px;margin-left:auto;background:none;border:0;font-size:13px;font-weight:450;color:#536c7d}
+#fe-editor .fe-buttons .fe-remove:hover{color:#97302a;background:transparent}
+#fe-editor #fe-options button:hover{text-decoration:none}
+#fe-options .fe-row{align-items:center;padding:13px 5px 13px 0}
+#fe-options .fe-mark{width:28px;min-width:28px;height:28px;flex:none}
+#fe-options [aria-pressed=true] .fe-mark{background:#e1f5ef;border-color:#b7ded4;color:#007768}
+#fe-editor .fe-empty{display:block;padding:30px 0;text-align:center;color:var(--quiet)}
+.fe-bottom{border-top:1px solid var(--rule);padding:15px 23px;flex-wrap:wrap}
+#fe-notice{flex:1;min-width:180px;color:#496779;font-size:13px}
+#fe-notice[data-error=true]{color:#923d25}
+.fe-primary,.fe-secondary{border-radius:5px;display:inline-flex;min-height:40px;align-items:center;padding:7px 17px;font-size:14px}
+.fe-secondary{border:1px solid #b6cdd6}
+.fe-primary{background:#00657b;color:white;font-weight:550}
+.fe-primary:not(:disabled):hover,.fe-secondary:not(:disabled):hover{background:#004d65;color:white;text-decoration:none}
+#fe-notice a,#fe-notice button{margin-left:4px;text-decoration:underline;text-underline-offset:3px}
+#fe-editor:has(.fe-transfer:not([hidden])){height:auto;width:min(690px,95vw)}
+.fe-transfer{overflow:auto;padding:28px;max-width:690px;margin:auto}
+.fe-transfer p{margin:12px 0}
+#fe-output{font:14px/1.55 var(--mono);color:var(--ink);background:#f5f9fb;border:1px solid var(--rule);width:100%;border-radius:4px;padding:11px;resize:vertical}
+.fe-transfer>div{margin:16px 0 22px;flex-wrap:wrap}
+@media(max-width:760px){
+ #fe-editor{width:96vw;max-width:96vw;height:95vh;height:95dvh;font-size:14px}
+ #fe-edit{margin-left:auto;font-size:13px;padding:6px 2px}
+ .fe-work{display:flex;flex-direction:column}
+ .fe-tabs{display:flex;gap:0;border-bottom:1px solid var(--rule)}
+ .fe-tabs button{flex:1;padding:12px 2px;color:var(--quiet);border-bottom:2px solid transparent}
+ .fe-tabs [aria-pressed=true]{color:#006373;border-bottom-color:#007e88}
+ .fe-top{padding:8px 11px 8px 16px}
+ #fe-title{font-size:18px}
+ .fe-pane{padding:0 15px;flex:1}
+ .fe-heading{padding:12px 0}
+ .fe-work:not(.adding) #fe-library,.fe-work.adding #fe-current,#fe-library>.fe-heading{display:none}
+ .fe-search{margin-top:14px}
+ #fe-query{font-size:16px}
+ .fe-buttons button{min-width:38px;height:35px}
+ .fe-bottom{padding:12px 15px;gap:8px}
+ .fe-bottom>div{margin-left:auto}
+ .fe-transfer{padding:20px}
+ .fe-primary,.fe-secondary{padding:8px 12px}
+ #fe-notice{font-size:12px}
+ #fe-draft{font-size:13px}
+}
+@media(max-width:510px){
+ #fe-edit span{display:none}
+ #fe-edit{padding:5px}
+ #fe-notice{flex-basis:100%}
+ .fe-bottom>div{width:100%}
+ .fe-bottom>div button{flex:1;justify-content:center}
+}
+@media print{#fe-edit,#fe-editor,#fe-draft{display:none!important}}
+
 </style></head>
 <body class="sound concept"><div id="site"><div class="wrap"><header class="identity-line"><div><a href="#profile" class="signature"><svg viewBox="0 0 24 24" aria-hidden="true" class="sym sym-signal" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.65"><path d="M2 12h2m2-4v8m4-12v16m4-14v12m4-9v6m2-3h2"/></svg>
     <strong><span class="zh" lang="zh-CN">刘榕昇</span><span class="en" lang="en">Rongsheng Liu</span></strong><span class="sub-id"><span class="zh" lang="zh-CN">Rongsheng Liu</span><span class="en" lang="en">刘榕昇</span></span></a>
@@ -1196,6 +1291,43 @@ dialog.widefig{width:min(95vw,1040px);overscroll-behavior:contain}
     <button autofocus><span class="zh" lang="zh-CN">关闭</span><span class="en" lang="en">Close</span> <span aria-hidden="true">×</span></button>
   </form></div>
   <figure></figure>
+</dialog>
+<dialog id="fe-editor" aria-labelledby="fe-title">
+  <div class="fe-top">
+    <h2 id="fe-title"><span class="zh">编辑代表论文</span><span class="en">Edit selected publications</span></h2>
+    <button id="fe-close" aria-label="关闭 · Close" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <div class="fe-work">
+    <div class="fe-tabs">
+      <button aria-controls="fe-current" aria-pressed="true"><span class="zh">已选</span><span class="en">Selected</span> <span class="fe-size"></span></button>
+      <button aria-controls="fe-library" aria-pressed="false"><span class="zh">从论文库添加</span><span class="en">Add papers</span></button>
+    </div>
+    <div id="fe-current" class="fe-pane">
+      <div class="fe-heading"><h3><span class="zh">首页展示顺序</span><span class="en">Display order</span> <span class="fe-size"></span></h3>
+        <button id="fe-reset"><span class="zh">恢复原选择</span><span class="en">Reset</span></button></div>
+      <ol id="fe-selection"></ol>
+    </div>
+    <div id="fe-library" class="fe-pane">
+      <label class="fe-heading" for="fe-query"><span class="zh">论文库</span><span class="en">Library</span> <span id="fe-count"></span></label>
+      <label class="fe-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+        <input type="search" id="fe-query" autocomplete="off">
+      </label>
+      <div id="fe-options"></div>
+    </div>
+  </div>
+  <div class="fe-transfer" hidden>
+    <h3><span class="zh">在 GitHub 确认发布</span><span class="en">Confirm on GitHub</span></h3>
+    <p><span class="zh">复制下方清单，用 14rsliu 登录 GitHub，打开编辑页。全选文件内容，粘贴替换，再点 <b>Commit changes</b> 提交至 main。网页会在部署后更新。</span><span class="en">Copy this list, sign in to GitHub as 14rsliu, and open the editor. Select the entire file, paste the list and choose <b>Commit changes</b> on main. The site updates after deployment.</span></p>
+    <textarea id="fe-output" readonly aria-label="代表论文清单 · Selected paper IDs" spellcheck="false" rows="3"></textarea>
+    <div><button id="fe-copy" class="fe-secondary"><span class="zh">复制清单</span><span class="en">Copy list</span></button>
+    <a class="fe-primary" target="_blank" rel="noopener noreferrer" href="https://github.com/14rsliu/14rsliu.github.io/edit/main/docs/featured.json"><span class="zh">打开 GitHub 编辑页 ↗</span><span class="en">Open GitHub editor ↗</span></a></div>
+    <button id="fe-back"><span class="zh">← 返回编辑</span><span class="en">← Back to editor</span></button>
+  </div>
+  <div class="fe-bottom">
+    <span id="fe-notice" role="status"></span>
+    <div><button id="fe-preview" class="fe-secondary"><span class="zh">预览主页</span><span class="en">Preview</span></button>
+    <button id="fe-publish" class="fe-primary"></button></div>
+  </div>
 </dialog>
 <script type="application/json" id="resources">{"bib":{"ress2026":"@article{ress2026,\n  title = {{Learning from silence: Unsupervised deep learning for acoustic leak detection in data-scarce water distribution networks}},\n  author = {Liu, Rongsheng and Zayed, Tarek and Taiwo, Ridwan and Yang, Jingchao},\n  journal = {Reliability Engineering \\& System Safety},\n  year = {2027},\n  volume = {277},\n  pages = {113139},\n  doi = {10.1016/j.ress.2026.113139}\n}","wr2026":"@article{wr2026,\n  title = {{Cross-regional leak detection in water distribution networks through domain transfer}},\n  author = {Xu, Ziyang and Liu, Rongsheng and Liu, Haixing and Zayed, Tarek},\n  journal = {Water Research},\n  year = {2026},\n  volume = {290},\n  pages = {125150},\n  doi = {10.1016/j.watres.2025.125150}\n}","wrx2026":"@article{wrx2026,\n  title = {{Towards smart water infrastructure: Retrieval-augmented large language models for acoustic leak detection}},\n  author = {Liu, Rongsheng and Xu, Ziyang and Zayed, Tarek and Liu, Haixing and Zhao, Yiyu and Chang, Zifeng},\n  journal = {Water Research X},\n  year = {2026},\n  volume = {33},\n  pages = {100610},\n  doi = {10.1016/j.wroa.2026.100610}\n}","jautcon2026107039":"@article{jautcon2026107039,\n  title = {{Physics-guided U-Net for pipeline leak noise inversion and localization}},\n  author = {Xu, Ziyang and Liu, Haixing and Zayed, Tarek and Xiao, Rui and Liu, Rongsheng and Zheng, Run and Zeng, Yukai},\n  journal = {Automation in Construction},\n  year = {2026},\n  volume = {189},\n  pages = {107039},\n  doi = {10.1016/j.autcon.2026.107039}\n}","wr2025":"@article{wr2025,\n  title = {{Acoustic leak localization for water distribution network through time-delay-based deep learning approach}},\n  author = {Liu, Rongsheng and Zayed, Tarek and Xiao, Rui},\n  journal = {Water Research},\n  year = {2025},\n  volume = {268},\n  pages = {122600},\n  doi = {10.1016/j.watres.2024.122600}\n}","pub_3":"@article{pub3,\n  title = {{A critical systematic review of machine learning based models for water leak detection using vibroacoustic technology}},\n  author = {Liu, Rongsheng and Zayed, Tarek and Xiao, Rui},\n  journal = {Engineering Applications of Artificial Intelligence},\n  year = {2025},\n  volume = {158},\n  pages = {111432},\n  doi = {10.1016/j.engappai.2025.111432}\n}","pub_5":"@article{pub5,\n  title = {{Investigating the Performance of Kolmogorov–Arnold Network on Acoustic Leak Detection in Water Distribution Networks}},\n  author = {Liu, Rongsheng and Zayed, Tarek and Xiao, Rui},\n  journal = {IEEE Transactions on Instrumentation and Measurement},\n  year = {2025},\n  volume = {74},\n  pages = {1--8},\n  doi = {10.1109/tim.2025.3577842}\n}","pub_6":"@article{pub6,\n  title = {{Explainable Machine-Learning Leak Identification Framework for Water Distribution Networks}},\n  author = {Liu, Rongsheng and Zayed, Tarek and Xiao, Rui},\n  journal = {Journal of Computing in Civil Engineering},\n  year = {2025},\n  volume = {39},\n  number = {6},\n  pages = {04025090},\n  doi = {10.1061/jccee5.cpeng-6119}\n}","pub_7":"@article{pub7,\n  title = {{Leak detection in water distribution networks using micro-electromechanical systems-based accelerometers: a machine learning approach}},\n  author = {Liu, Rongsheng and Tariq, Salman and Tijani, Ibrahim A. and Fan, Harris and Abdelmageed, Sherif and Fares, Ali and Zayed, Tarek},\n  journal = {Water Practice \\& Technology},\n  year = {2025},\n  volume = {20},\n  number = {9},\n  pages = {1900--1920},\n  doi = {10.2166/wpt.2025.109}\n}","pub_11":"@article{pub11,\n  title = {{Time-Transformer for acoustic leak detection in water distribution network}},\n  author = {Liu, Rongsheng and Zayed, Tarek and Xiao, Rui and Hu, Qunfang},\n  journal = {Journal of Civil Structural Health Monitoring},\n  year = {2025},\n  volume = {15},\n  number = {3},\n  pages = {759--775},\n  doi = {10.1007/s13349-024-00845-2}\n}","pub_13":"@article{pub13,\n  title = {{Incentive mechanism design for promoting high-quality green buildings in China’s multi-level governance system}},\n  author = {Hu, Qidan and Xiong, Feng and Shen, Geoffrey Qiping and Liu, Rongsheng and Xue, Jin and Wu, Hengqin and Zhou, Xin},\n  journal = {Building and Environment},\n  year = {2025},\n  volume = {269},\n  pages = {112358},\n  doi = {10.1016/j.buildenv.2024.112358}\n}","jrser2024115237":"@article{jrser2024115237,\n  title = {{Managing carbon emissions in construction: Current status and emerging trends}},\n  author = {Zhao, Yiyu and Li, Clyde Zhengdao and Shen, Geoffrey Qiping and Teng, Yue and Wu, Hengqin and Liu, Rongsheng},\n  journal = {Renewable and Sustainable Energy Reviews},\n  year = {2025},\n  volume = {211},\n  pages = {115237},\n  doi = {10.1016/j.rser.2024.115237}\n}","9780784485910042":"@inproceedings{9780784485910042,\n  title = {{Investigating Stakeholder-Associated Risks for Prefabricated Housing Production}},\n  author = {Zhao, Yiyu and Teng, Yue and Shen, Geoffrey Qiping and Liu, Rongsheng},\n  booktitle = {ICCREM 2024},\n  year = {2025},\n  pages = {445--457},\n  doi = {10.1061/9780784485910.042}\n}","wr2024":"@article{wr2024,\n  title = {{Advanced acoustic leak detection in water distribution networks using integrated generative model}},\n  author = {Liu, Rongsheng and Zayed, Tarek and Xiao, Rui},\n  journal = {Water Research},\n  year = {2024},\n  volume = {254},\n  pages = {121434},\n  doi = {10.1016/j.watres.2024.121434}\n}","npj2024":"@article{npj2024,\n  title = {{Contrastive learning method for leak detection in water distribution networks}},\n  author = {Liu, Rongsheng and Zayed, Tarek and Xiao, Rui},\n  journal = {npj Clean Water},\n  year = {2024},\n  volume = {7},\n  number = {1},\n  pages = {118},\n  doi = {10.1038/s41545-024-00406-6}\n}","pub_12":"@article{pub12,\n  title = {{Data-Driven Approaches for Vibroacoustic Localization of Leaks in Water Distribution Networks}},\n  author = {Liu, Rongsheng and Tariq, Salman and Tijani, Ibrahim A. and Fares, Ali and Bakhtawar, Beenish and Fan, Harris and Zhang, Rui and Zayed, Tarek},\n  journal = {Environmental Processes},\n  year = {2024},\n  volume = {11},\n  number = {1},\n  pages = {14},\n  doi = {10.1007/s40710-024-00682-x}\n}","pub_14":"@article{pub14,\n  title = {{Promoting green buildings in China's multi-level governance system: A tripartite evolutionary game analysis}},\n  author = {Hu, Qidan and Xiong, Feng and Shen, Geoffrey Qiping and Liu, Rongsheng and Wu, Hengqin and Xue, Jin},\n  journal = {Building and Environment},\n  year = {2023},\n  volume = {242},\n  pages = {110548},\n  doi = {10.1016/j.buildenv.2023.110548}\n}","pub_15":"@article{pub15,\n  title = {{Construction and demolition waste generation prediction and spatiotemporal analysis: a case study in Sichuan, China}},\n  author = {Hu, Qidan and Liu, Rongsheng and Su, Peiyan and Huang, Jun and Peng, Ying},\n  journal = {Environmental Science and Pollution Research},\n  year = {2023},\n  volume = {30},\n  number = {14},\n  pages = {41623--41643},\n  doi = {10.1007/s11356-022-25062-6}\n}","pub_16":"@article{pub16,\n  title = {{Evaluating the effects of policies on building construction waste management: a hybrid dynamic approach}},\n  author = {Ding, Zhikun and Sun, Zihuan and Liu, Rongsheng and Xu, Xiaoxiao},\n  journal = {Environmental Science and Pollution Research},\n  year = {2023},\n  volume = {30},\n  number = {25},\n  pages = {67378--67397},\n  doi = {10.1007/s11356-023-27172-1}\n}","buildings13051162":"@article{buildings13051162,\n  title = {{Incentive Mechanism of BIM Application in Prefabricated Buildings Based on Evolutionary Game Analysis}},\n  author = {Yang, Chunyi and Xiong, Feng and Hu, Qidan and Liu, Rongsheng and Li, Shilong},\n  journal = {Buildings},\n  year = {2023},\n  volume = {13},\n  number = {5},\n  pages = {1162},\n  doi = {10.3390/buildings13051162}\n}","jenbuild2023112862":"@article{jenbuild2023112862,\n  title = {{Evaluating the effect of normative feedback on energy conservation in a shared space}},\n  author = {Zhu, Jiaolan and Morshed Alam, Md and Liu, Rongsheng and Wang, Jiayuan and Ding, Zhikun and Ekambaram, Palaneeswaran},\n  journal = {Energy and Buildings},\n  year = {2023},\n  volume = {284},\n  pages = {112862},\n  doi = {10.1016/j.enbuild.2023.112862}\n}","jenbuild2022112641":"@article{jenbuild2022112641,\n  title = {{Green building policies in China: A policy review and analysis}},\n  author = {Hu, Qidan and Xue, Jin and Liu, Rongsheng and Qiping Shen, Geoffrey and Xiong, Feng},\n  journal = {Energy and Buildings},\n  year = {2023},\n  volume = {278},\n  pages = {112641},\n  doi = {10.1016/j.enbuild.2022.112641}\n}","pub_17":"@article{pub17,\n  title = {{A text mining-based thematic model for analyzing construction and demolition waste management studies}},\n  author = {Ding, Zhikun and Liu, Rongsheng and Yuan, Hongping},\n  journal = {Environmental Science and Pollution Research},\n  year = {2021},\n  volume = {28},\n  number = {24},\n  pages = {30499--30527},\n  doi = {10.1007/s11356-021-13989-1}\n}","pub_18":"@article{pub18,\n  title = {{An agent-based model approach for urban demolition waste quantification and a management framework for stakeholders}},\n  author = {Ding, Zhikun and Liu, Rongsheng and Wang, Yifei and Tam, Vivian WY. and Ma, Mingxue},\n  journal = {Journal of Cleaner Production},\n  year = {2021},\n  volume = {285},\n  pages = {124897},\n  doi = {10.1016/j.jclepro.2020.124897}\n}","pub_19":"@article{pub19,\n  title = {{A Thematic Network-Based Methodology for the Research Trend Identification in Building Energy Management}},\n  author = {Ding, Zhikun and Liu, Rongsheng and Li, Zongjie and Fan, Cheng},\n  journal = {Energies},\n  year = {2020},\n  volume = {13},\n  number = {18},\n  pages = {4621},\n  doi = {10.3390/en13184621}\n}"},"notes":{"wrx2026":["检索增强大语言模型如何判断漏水？","How can retrieved examples inform a leak diagnosis?","模型先从声学特征库中检索相似录音，再把相似样本的已知状态与待测信号一起交给大语言模型，用于判断是否漏水并说明依据。","The system retrieves recordings with similar acoustic features. A language model uses their known leak status and the new signal to classify the case and explain its decision."],"wr2026":["检漏模型能否跨城市使用？","Can a leak detector transfer between cities?","管材和背景噪声的差异会改变漏水信号的特征分布。这项工作研究如何缩小不同管网之间的特征差异，让一个地区的标注样本也能帮助另一个地区识别漏水声。","Pipe materials and background noise affect how leaks sound. This work studies how to align acoustic features across networks so that labeled examples from one region can inform leak detection in another."],"wr2025":["怎样用两个测点估计漏点位置？","How do two sensors locate a leak?","漏水声沿管道向两端传播，到达两个测点的时间通常不同。我们用一维残差卷积网络估计这段时间差，再结合测点间距和声波传播速度推算漏点位置。","Leak noise travels along a pipe and typically reaches two sensors at different times. A one-dimensional residual convolutional network estimates the delay. The sensor spacing and propagation speed then give the leak position."]},"name":["刘榕昇","Rongsheng Liu"]}</script>
 <script>'use strict';
@@ -1813,4 +1945,273 @@ addEventListener('pagehide',stop);document.addEventListener('visibilitychange',(
 mix(sets[0]);
 
 })();
+
+;// Keep publication records immutable. The saved selection is an ordered array of IDs.
+(async () => {
+  const section = $('#works'), box = section.querySelector('.highlights');
+  const rows = new Map(list.map(row => [row.dataset.key, row]));
+  const originals = new Map([...box.children].map(row => [row.dataset.key, row]));
+  const defaults = [...originals.keys()];
+  const valid = ids => Array.isArray(ids) && ids.length > 0 && ids.length <= rows.size &&
+    ids.every(id => rows.has(id)) && new Set(ids).size === ids.length;
+  const same = (a,b) => JSON.stringify(a) === JSON.stringify(b);
+  const requested = new URLSearchParams(location.search).get('edit') === 'featured';
+  const local = false;
+  const offline = location.protocol === 'file:';
+  const editor = $('#fe-editor');
+  let published = defaults, draft, direct = false, loaded = offline, stored = true, busy = false;
+  const cacheKey = 'liu.sound.featured.published.v1';
+  const draftKey = 'liu.sound.featured.draft.v1';
+
+  function display(ids) {
+    const articles = ids.map(id => {
+      const row = rows.get(id);
+      if (originals.has(id)) {
+        const node = originals.get(id);
+        // OpenAlex might have refreshed while this node was detached.
+        const count = row.querySelector('[data-cites]');
+        node.querySelector('[data-cites]').textContent = count.textContent;
+        node.querySelector('.cited').title = count.parentElement.title;
+        return node;
+      }
+      const node = row.cloneNode(true);
+      node.className = 'pub featured no-figure';
+      node.hidden = false;
+      node.querySelectorAll('[data-cite]').forEach(b => b.onclick = () => showDialog(b));
+      return node;
+    });
+    box.replaceChildren(...articles);
+  }
+
+  if (!offline) {
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 6500);
+    try {
+      const res = await fetch('/featured.json', {cache:'no-cache', credentials:'omit', signal:controller.signal});
+      const ids = res.ok && await res.json();
+      if (!valid(ids)) throw Error('Invalid selection');
+      published = ids;
+      loaded = true;
+      direct = local && res.headers.get('X-Featured-Editor') === '1';
+      try { localStorage.setItem(cacheKey, JSON.stringify(ids)); } catch {}
+    } catch {
+      try {
+        const cached = JSON.parse(localStorage.getItem(cacheKey));
+        if (valid(cached)) published = cached;
+      } catch {}
+    } finally { clearTimeout(timeout); }
+    if (!same(published, defaults)) display(published);
+  }
+  // Visitors see only the published selection. Drafts are private to the editor's browser.
+  if (!(local || requested)) return;
+  const edit = document.createElement('button');
+  edit.id = 'fe-edit';
+  edit.setAttribute('aria-label','编辑代表论文 · Edit selected publications');
+  edit.setAttribute('aria-haspopup','dialog');
+  edit.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 16 12-12a2.83 2.83 0 0 1 4 4L8 20l-5 1zM14 6l4 4"/></svg><span class="zh">编辑</span><span class="en">Edit</span>';
+  section.querySelector('.jump').before(edit);
+  const banner = document.createElement('div');
+  banner.id = 'fe-draft';
+  banner.hidden = true;
+  banner.innerHTML = '<span class="zh">草稿预览 · 仅自己可见</span><span class="en">Private draft preview</span><button><span class="zh">继续编辑</span><span class="en">Edit draft</span></button><button><span class="zh">退出预览</span><span class="en">Exit preview</span></button>';
+  box.before(banner);
+
+  const papers = new Map(window.PUBLICATIONS.map(p => [p.id,p]));
+  const selected = $('#fe-selection'), options = $('#fe-options'), query = $('#fe-query');
+  const publish = $('#fe-publish'), preview = $('#fe-preview'), reset = $('#fe-reset');
+  const notice = $('#fe-notice'), work = $('.fe-work'), transfer = $('.fe-transfer');
+  const text = (tag, cls, value) => {
+    const el = document.createElement(tag);
+    el.className = cls;
+    el.textContent = value;
+    return el;
+  };
+  const glyphs = {up:'M5 15l7-7 7 7',down:'M5 9l7 7 7-7',add:'M5 12h14M12 5v14',chosen:'M4 12l5 5L20 6'};
+  function icon(action) {
+    return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+glyphs[action]+'"/></svg>';
+  }
+  function paperInfo(id) {
+    const p = papers.get(id);
+    const info = text('span','fe-info','');
+    const title = text('span','fe-name',p.title);
+    title.lang = 'en';
+    const detail = text('span','fe-details',p.journal+' · '+p.year);
+    if (originals.has(id)) detail.append(text('i','',t(' · 含原图',' · Figure')));
+    info.append(title,detail);
+    return info;
+  }
+  function message(value,error=false) {
+    notice.dataset.error = String(error);
+    notice.textContent = value;
+  }
+  function status() {
+    const changed = !same(draft,published);
+    publish.disabled = !draft.length || !changed || !loaded;
+    preview.disabled = !draft.length;
+    reset.disabled = !changed;
+    all('#fe-editor .fe-size').forEach(el => el.textContent = draft.length);
+    if (!loaded) {
+      message(t('清单加载失败，暂不能发布。','Could not load the list. Publishing is disabled. '),true);
+      const again = text('button','',t('重新加载','Reload'));
+      again.onclick = () => location.reload();
+      notice.append(again);
+    } else if (!draft.length) message(t('请至少选择一篇论文。','Select at least one paper.'),true);
+    else if (!changed) message(t('调整顺序或更换论文，不影响全部论文列表。','These changes only affect the homepage.'));
+    else message(stored ? t('草稿已保存在此浏览器，尚未发布。','Draft saved in this browser. Not published.')
+                        : t('草稿仅在当前页面有效。','Draft will be lost on reload.'),!stored);
+  }
+  function saveDraft() {
+    try {
+      if (same(draft,published)) localStorage.removeItem(draftKey);
+      else localStorage.setItem(draftKey, JSON.stringify({base:published, ids:draft}));
+      stored = true;
+    } catch { stored = false; }
+  }
+  function change(id,action) {
+    const i = draft.indexOf(id);
+    if (i === -1) draft.push(id);
+    else if (action === 'toggle') draft.splice(i,1);
+    else {
+      const j = action === 'up' ? i-1 : i+1;
+      if (j < 0 || j >= draft.length) return;
+      [draft[i],draft[j]] = [draft[j],draft[i]];
+    }
+    saveDraft();
+    const inLibrary = options.contains(document.activeElement);
+    render();
+    if (inLibrary) options.querySelector('[data-id="'+id+'"]')?.focus({preventScroll:true});
+    else {
+      const target = selected.children[draft.includes(id) ? draft.indexOf(id) : Math.min(i,draft.length-1)];
+      const next = target?.querySelector('[data-move="'+action+'"]:enabled') || target?.querySelector('button:enabled');
+      if (next) next.focus();
+      else if (!draft.length) switchPane(true);
+    }
+  }
+  function renderLibrary() {
+    const parts = words(query.value).split(/\s+/);
+    options.replaceChildren();
+    list.forEach((row,i) => {
+      const id = row.dataset.key;
+      if (!parts.every(term => terms[i].includes(term))) return;
+      const active = draft.includes(id);
+      const b = text('button','fe-row','');
+      b.dataset.id = id;
+      b.setAttribute('aria-pressed',String(active));
+      b.title = active ? t('移出代表论文','Remove from selection') : t('添加到代表论文','Add to selection');
+      const mark = text('span','fe-mark','');
+      mark.innerHTML = icon(active ? 'chosen' : 'add');
+      b.append(paperInfo(id),mark);
+      b.onclick = () => change(id,'toggle');
+      options.append(b);
+    });
+    $('#fe-count').textContent = options.childElementCount;
+    if (!options.childElementCount) options.append(text('p','fe-empty',t('没有匹配的论文，请换个关键词。','No matches. Try another keyword.')));
+  }
+  function render() {
+    selected.replaceChildren();
+    draft.forEach((id,i) => {
+      const row = text('li','fe-row','');
+      const info = paperInfo(id);
+      const buttons = text('span','fe-buttons','');
+      function control(key,label,disabled) {
+        const b = text('button',key==='toggle'?'fe-remove':'',key==='toggle'?label:'');
+        b.title = label;
+        b.dataset.move = key;
+        b.setAttribute('aria-label',label+' · '+papers.get(id).title);
+        if (key!=='toggle') b.innerHTML = icon(key);
+        b.disabled = disabled;
+        b.onclick = () => change(id,key);
+        buttons.append(b);
+      }
+      control('up',t('上移','Move up'),!i);
+      control('down',t('下移','Move down'),i===draft.length-1);
+      control('toggle',t('移出','Remove'),false);
+      info.append(buttons);
+      row.append(text('span','fe-num',String(i+1).padStart(2,'0')),info);
+      selected.append(row);
+    });
+    if (!draft.length) selected.append(text('li','fe-empty',t('从论文库添加代表论文','Choose papers from the library.')));
+    renderLibrary();
+    status();
+  }
+  function switchPane(adding) {
+    work.classList.toggle('adding',adding);
+    all('.fe-tabs button').forEach((b,i) => b.setAttribute('aria-pressed',String(Boolean(i)===adding)));
+  }
+  all('.fe-tabs button').forEach((b,i) => b.onclick = () => switchPane(Boolean(i)));
+  query.oninput = () => { renderLibrary(); options.scrollTop = 0; };
+  function showTransfer(open) {
+    transfer.hidden = !open;
+    work.hidden = $('.fe-bottom').hidden = open;
+    if (open) {
+      $('#fe-output').value = JSON.stringify(draft);
+      $('#fe-copy').textContent = t('复制清单','Copy list');
+      $('#fe-copy').focus();
+    }
+  }
+  function openEditor() {
+    if (!draft) {
+      draft = published.slice();
+      try {
+        const saved = JSON.parse(localStorage.getItem(draftKey));
+        if (same(saved?.base,published) && (valid(saved.ids) || same(saved.ids,[]))) draft = saved.ids;
+      } catch {}
+    }
+    previewMode(false);
+    query.value = '';
+    query.placeholder = t('题名、作者、期刊或 DOI','Title, author, journal or DOI');
+    publish.textContent = publishLabel();
+    switchPane(!draft.length);
+    showTransfer(false);
+    render();
+    editor.showModal();
+  }
+  function previewMode(on) {
+    if (!on && banner.hidden) return;
+    banner.hidden = !on;
+    display(on ? draft : published);
+  }
+  edit.onclick = banner.querySelector('button').onclick = openEditor;
+  banner.lastElementChild.onclick = () => previewMode(false);
+  $('#fe-close').onclick = () => editor.close();
+  reset.onclick = () => {
+    draft = published.slice();
+    query.value = '';
+    saveDraft();
+    render();
+  };
+  preview.onclick = () => {
+    editor.close();
+    previewMode(true);
+    section.scrollIntoView();
+    banner.querySelector('button').focus({preventScroll:true});
+  };
+  $('#fe-back').onclick = () => {showTransfer(false);publish.focus();};
+  $('#fe-copy').onclick = async function() {
+    const output = $('#fe-output');
+    try { await navigator.clipboard.writeText(output.value); }
+    catch {
+      output.focus();output.select();
+      let ok = false;
+      try {ok = document.execCommand('copy');} catch {}
+      if (!ok) {this.textContent=t('已选中，请手动复制','Selected. Copy manually.');return;}
+    }
+    this.textContent = t('已复制','Copied');
+  };
+  let publishLabel = () => t('通过 GitHub 发布','Publish via GitHub');
+  publish.onclick = () => showTransfer(true);
+
+  editor.oncancel = e => {
+    if (busy || !transfer.hidden) {
+      e.preventDefault();
+      if (!busy) $('#fe-back').click();
+    }
+  };
+  addEventListener('hashchange',() => {
+    if (!busy) editor.close();
+    previewMode(false);
+  });
+  if (requested && ['profile','works'].includes(active)) openEditor();
+})();
+
 </script></body></html>
